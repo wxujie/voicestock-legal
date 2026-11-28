@@ -1,0 +1,10 @@
+# VoiceStock Legal
+
+Public privacy policy and terms of service for **VoiceStock (声仓)** for Android.
+
+- [Privacy Policy (中文)](https://wxujie.github.io/voicestock-legal/privacy-zh.html)
+- [Privacy Policy (English)](https://wxujie.github.io/voicestock-legal/privacy-en.html)
+- [Terms of Service (中文)](https://wxujie.github.io/voicestock-legal/terms-zh.html)
+- [Terms of Service (English)](https://wxujie.github.io/voicestock-legal/terms-en.html)
+
+Contact: wxujie666@gmail.com
