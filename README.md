@@ -1,6 +1,6 @@
-# VoiceStock Legal
+# StockCat AI Legal
 
-Public privacy policy and terms of service for **VoiceStock (声仓)** for Android.
+Public privacy policy and terms of service for **StockCat AI (仓管AI猫)** for Android.
 
 - [Privacy Policy (中文)](https://wxujie.github.io/voicestock-legal/privacy-zh.html)
 - [Privacy Policy (English)](https://wxujie.github.io/voicestock-legal/privacy-en.html)
