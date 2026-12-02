@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete account and data — 仓管AI猫 StockCat AI</title>
+<meta name="description" content="How to delete your StockCat AI account and associated cloud data.">
+<style>
+  :root {
+    --bg: #f5f7fb; --card: #ffffff; --ink: #101828; --muted: #5a6475;
+    --line: #e4e7ec; --brand: #0b1f3a; --accent: #0f9d76; --accent-soft: #e6f7f1;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: radial-gradient(900px 320px at 85% -20%, rgba(82,244,193,.18), transparent 70%), var(--brand);
+    color: #fff; padding: 48px 24px 40px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+  .logo {
+    width: 44px; height: 44px; border-radius: 12px; flex: none;
+    background: rgba(110,242,196,.14); border: 1px solid rgba(110,242,196,.38);
+    display: grid; place-items: center;
+  }
+  .logo svg { width: 26px; height: 26px; }
+  .brand span { font-weight: 700; font-size: 17px; letter-spacing: .2px; }
+  h1 { font-size: clamp(28px, 4vw, 38px); line-height: 1.2; margin: 0 0 10px; letter-spacing: -.02em; }
+  .sub { color: rgba(255,255,255,.74); margin: 0; font-size: 15px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 22px; color: rgba(255,255,255,.8); font-size: 14px; }
+  .lang { margin-top: 20px; font-size: 14px; }
+  .lang a { color: #6ef2c4; text-decoration: none; margin-right: 16px; }
+  .lang a:hover { text-decoration: underline; }
+  main { padding: 32px 24px 72px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: clamp(22px, 4vw, 40px); box-shadow: 0 12px 40px rgba(16,24,40,.06);
+  }
+  article h2 { font-size: 21px; margin: 34px 0 10px; padding-top: 22px; border-top: 1px solid var(--line); line-height: 1.35; }
+  article h2:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+  article h3 { font-size: 17px; margin: 24px 0 8px; }
+  article p { margin: 10px 0; }
+  article ul, article ol { padding-left: 22px; margin: 10px 0; }
+  article li { margin: 5px 0; }
+  article a { color: #0b6b52; }
+  article code, article pre {
+    background: var(--accent-soft); border-radius: 8px; padding: 2px 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 90%;
+  }
+  article pre { padding: 14px 16px; overflow-x: auto; white-space: pre-wrap; }
+  article strong { font-weight: 600; }
+  .button {
+    display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+    border-radius: 10px; padding: 11px 18px; font-weight: 600; margin: 6px 0;
+  }
+  .button:hover { filter: brightness(.96); }
+  .note { background: #fff8e6; border: 1px solid #f5d98b; border-radius: 12px; padding: 14px 16px; margin: 14px 0; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 24px 40px; }
+  footer a { color: var(--muted); }
+  @media print {
+    body { background: #fff; }
+    header { background: #fff; color: var(--ink); padding: 0 0 18px; }
+    .logo, .lang { display: none; }
+    .sub, .meta { color: var(--muted); }
+    .card { border: 0; box-shadow: none; padding: 0; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#6ef2c4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M3.5 9.2 12 5l8.5 4.2V19a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1Z"/><path d="m3.5 9.2 8.5 4.2 8.5-4.2M12 13.4V20"/></svg></div>
+      <span>仓管AI猫 · StockCat AI</span>
+    </div>
+    <h1>Delete account and data</h1>
+    <p class="sub">How to delete your StockCat AI cloud account and associated data.</p>
+    <div class="meta">
+      <span><strong>Effective:</strong> 2026-12-02</span>
+      <span><strong>App:</strong> 仓管AI猫 / StockCat AI</span>
+      <span><strong>Package:</strong> com.voicestock.app</span>
+    </div>
+    <div class="lang"><a href="#english">English</a><a href="#chinese">中文</a></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="card">
+    <article id="english">
+      <h2>Option 1: Delete in the app (recommended)</h2>
+      <ol>
+        <li>Open the app and go to <strong>云协作 / Cloud Collaboration</strong>.</li>
+        <li>On your account card, tap <strong>删除账号 / Delete account</strong>.</li>
+        <li>Type the account email address to confirm, then tap <strong>永久删除 / Delete permanently</strong>.</li>
+      </ol>
+      <p>The account, device bindings, sign-in sessions and memberships are deleted immediately. If you own an organization, transfer ownership or delete the organization first.</p>
+
+      <h2>Option 2: Request deletion by email</h2>
+      <p>If you cannot access the app, send a request from the email address used for your StockCat AI account. We may ask for additional information to verify ownership.</p>
+      <p>
+        <a class="button" href="mailto:wxujie666@gmail.com?subject=StockCat%20AI%20account%20deletion%20request&amp;body=Account%20email%3A%0A%0ADisplay%20name%20(optional)%3A%0A%0AGoogle%20sign-in%20email%20(if%20used)%3A%0A%0AI%20request%20deletion%20of%20my%20StockCat%20AI%20account%20and%20all%20associated%20cloud%20data.">Email deletion request</a>
+      </p>
+      <p>Or copy this template:</p>
+      <pre>To: wxujie666@gmail.com
+Subject: StockCat AI account deletion request
+
+Account email:
+Display name (optional):
+Google sign-in email (if used):
+
+I request deletion of my StockCat AI account and all associated cloud data.</pre>
+
+      <h2>What we delete</h2>
+      <ul>
+        <li>Account profile: email address, display name, password hash and Google account identifier.</li>
+        <li>Device bindings and sign-in sessions (refresh tokens).</li>
+        <li>Organization memberships.</li>
+        <li>Cloud data for organizations you own, after the organization is transferred or deleted.</li>
+        <li>The local cloud-data cache on the device used to submit the in-app deletion.</li>
+      </ul>
+      <p>Data stored only in local free mode is not part of the cloud account. You can remove it by clearing the app's data or uninstalling the app.</p>
+
+      <h2>Processing time and retention</h2>
+      <p>We verify ownership and complete deletion within <strong>30 days</strong>, usually within 7 business days. We may retain limited records where required by law or for security and fraud prevention, such as billing, accounting or server security logs. Google Play purchase records are managed by Google.</p>
+
+      <div class="note">
+        <strong>Need help?</strong> Contact <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a>. Please do not send your password or verification codes.
+      </div>
+    </article>
+
+    <article id="chinese">
+      <h2>方式一：在应用内删除（推荐）</h2>
+      <ol>
+        <li>打开应用，进入 <strong>云协作</strong>。</li>
+        <li>在账号卡片上点击 <strong>删除账号</strong>。</li>
+        <li>输入账号邮箱确认，然后点击 <strong>永久删除</strong>。</li>
+      </ol>
+      <p>账号、设备绑定、登录会话和成员关系会立即删除。如果你是组织所有者，请先转让或删除组织。</p>
+
+      <h2>方式二：通过邮件申请删除</h2>
+      <p>如果无法登录应用，请使用注册账号时使用的邮箱发送删除申请。我们可能需要额外信息来验证账号归属。</p>
+      <p>
+        <a class="button" href="mailto:wxujie666@gmail.com?subject=StockCat%20AI%20account%20deletion%20request&amp;body=Account%20email%3A%0A%0ADisplay%20name%20(optional)%3A%0A%0AGoogle%20sign-in%20email%20(if%20used)%3A%0A%0AI%20request%20deletion%20of%20my%20StockCat%20AI%20account%20and%20all%20associated%20cloud%20data.">发送删除申请邮件</a>
+      </p>
+      <p>也可以复制以下模板：</p>
+      <pre>收件人：wxujie666@gmail.com
+主题：StockCat AI account deletion request
+
+账号邮箱：
+昵称（可选）：
+Google 登录邮箱（如使用）：
+
+我申请删除我的 StockCat AI 账号及所有相关云端数据。</pre>
+
+      <h2>我们会删除什么</h2>
+      <ul>
+        <li>账号资料：邮箱、昵称、密码哈希和 Google 账号标识。</li>
+        <li>设备绑定和登录会话（refresh token）。</li>
+        <li>组织成员关系。</li>
+        <li>你拥有的组织在完成转让或删除后的云端数据。</li>
+        <li>提交应用内删除时所在设备上的云端数据缓存。</li>
+      </ul>
+      <p>仅保存在本地免费模式下的数据不属于云账号，可通过清除应用数据或卸载应用删除。</p>
+
+      <h2>处理时限与保留</h2>
+      <p>我们会在验证账号归属后 <strong>30 天内</strong> 完成删除，通常不超过 7 个工作日。为遵守法律或出于安全、防欺诈目的，我们可能保留少量计费、财务或服务器安全日志。Google Play 购买记录由 Google 管理。</p>
+
+      <div class="note">
+        <strong>需要帮助？</strong> 请联系 <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a>。请不要发送密码或验证码。
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 仓管AI猫 · StockCat AI · <a href="index.html">Legal home</a> · <a href="privacy-en.html">Privacy Policy</a></p>
+</footer>
+</body>
+</html>
