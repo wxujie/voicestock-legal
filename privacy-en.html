@@ -86,7 +86,7 @@
     <h1>Privacy Policy</h1>
     <p class="sub">How StockCat AI handles your data and the choices you have.</p>
     <div class="meta">
-      <span><strong>Effective:</strong> 2026-11-28</span>
+      <span><strong>Effective:</strong> 2026-12-04</span>
       <span><strong>App:</strong> 仓管AI猫 / StockCat AI</span>
       <span><strong>Package:</strong> com.voicestock.app</span>
     </div>
@@ -100,58 +100,114 @@
   <div class="wrap">
     <article class="card">
 <h2>Summary</h2>
-<p>StockCat AI is an offline-first inventory tool. It does not require an account. Products, stock, movements, voice and camera frames are processed on this device and are not uploaded. Barcode scanning uses Google ML Kit, which sends diagnostics and usage statistics to Google as described in section 6.</p>
-<h2>1. Business data we process</h2>
-<p>Products, barcodes, stock quantities, movements and stocktakes, warehouses, custom fields and settings you enter are stored in private app storage on this device. The developer cannot access them and does not upload them to our servers.</p>
-<h2>2. Voice</h2>
-<p>Audio is captured through the microphone only when you start recording, and is processed on this device for speech recognition. Audio is not saved or uploaded. If you deny microphone permission, you can still type commands.</p>
-<h2>3. Camera</h2>
-<p>Camera frames are captured only when you open the scan page and grant permission, and are processed on this device for barcode recognition. Frames are not saved or uploaded. If you deny camera permission, you can still enter barcodes manually.</p>
-<h2>4. Backup files</h2>
-<p>A full backup (<code>.vsbak</code>) is created only when you export one to a location you choose. The developer cannot access it. Restoring a backup overwrites the data on this device. Automatic cloud backup and device-to-device transfer are disabled; use the in-app full backup when changing devices or reinstalling.</p>
-<h2>5. Permissions</h2>
+<p>StockCat AI is an offline-first inventory tool. Using it only on this device requires no account: products, stock, movements, voice and camera frames are processed on this device and are not uploaded. Cloud collaboration is optional. Only when you sign in and create or join an organization is the relevant account and business data synced encrypted to our servers for multi-device sync and teamwork. Barcode scanning uses Google ML Kit, which sends diagnostics and usage statistics to Google as described in section 5.</p>
+<h2>1. Local mode and cloud collaboration</h2>
 <ul>
-<li><strong>Microphone</strong>: voice entry; optional.</li>
-<li><strong>Camera</strong>: barcode scanning; optional.</li>
-<li><strong>Notifications</strong> (Android 13 and later): model download progress; optional, downloads continue if denied.</li>
-<li><strong>Network</strong>: used for speech or command model downloads and for barcode component diagnostics.</li>
-<li><strong>Foreground service</strong>: keeps model downloads running when the app is in the background.</li>
+<li><strong>Local mode (default, free)</strong>: no sign-in, no network, no business data upload. Products, stock, movements and settings stay on this device.</li>
+<li><strong>Cloud collaboration (optional, sign-in required, subscription required after trial)</strong>: after signing in you create an organization or join one with an invite code. Products, SKUs, warehouses, stock movements and command logs sync between your devices and our servers and are visible to members of the same organization.</li>
 </ul>
-<p>The app does not request contacts, location, photos, SMS, call logs or storage permissions.</p>
-<h2>6. Network and third-party components</h2>
-<h3>Model downloads</h3>
-<p>The app accesses the network only when you download speech or command models, fetching public model files from Hugging Face, HF Mirror and ModelScope. Requests do not include your products, stock, movements or account information. These sites may keep standard request logs (such as IP address) under their own policies.</p>
-<h3>Google ML Kit barcode scanning</h3>
-<p>Barcode scanning uses Google ML Kit (<code>com.google.mlkit:barcode-scanning</code>). According to Google's ML Kit data disclosure, the component sends Google the following diagnostics and usage statistics:</p>
+<p>You can sign out, leave the organization or stop using cloud collaboration at any time. Core local features keep working.</p>
+<h2>2. Information we collect</h2>
+<h3>2.1 Account and sign-in information (cloud collaboration only)</h3>
 <ul>
-<li>Device information (such as manufacturer, model, OS version and build) and available machine-learning hardware acceleration information;</li>
-<li>App package name and app version;</li>
-<li>A per-install identifier that is not intended to uniquely identify a user or physical device;</li>
-<li>Performance metrics, API configuration (such as image format and resolution), and input/output sizes;</li>
-<li>Feature version, event types (such as initialization and detection) and error codes.</li>
+<li><strong>Google Sign-In</strong>: Google account identifier (<code>sub</code>), email address, display name and avatar URL (if provided).</li>
+<li><strong>Email registration/sign-in</strong>: email address, display name, salted password hash (PBKDF2-HMAC-SHA256; plaintext passwords are never stored), email verification code hash and expiry, and password reset records.</li>
+<li><strong>Sessions and devices</strong>: refresh token hash, device identifier and name, platform, sign-in and last-active times, used for device binding, session rotation and security auditing.</li>
 </ul>
-<p>This data is used for diagnostics and usage analysis. <strong>It does not include barcode contents, products, stock, voice or camera frames.</strong> Google processes this data under its own privacy policy and states that it does not transfer it to third parties. See:</p>
+<h3>2.2 Organization and collaboration data (cloud collaboration only)</h3>
+<p>Organization name, memberships and roles, invite code hashes (plaintext invite codes are not stored), warehouses, products, SKUs, barcodes, specs, costs and prices, stock quantities, movements and stocktakes, notes, command logs, actor UUID and display-name snapshot, timestamps, sync versions and conflict records. This data belongs to you or your organization; we process it only to provide sync and collaboration.</p>
+<h3>2.3 Subscription information (cloud collaboration only)</h3>
+<p>Plan code, subscription status, expiry, grace period, auto-renewal flag, Google Play purchase token hash and subscription event identifiers. Payment methods, cards and billing addresses are handled by Google Play; we do not receive full payment details.</p>
+<h3>2.4 Technical logs</h3>
+<p>To keep the service secure and stable, servers record request time, IP address, endpoint, device identifier, response status, request ID and error information, retained for the minimum period necessary (normally no more than 90 days, except for security incidents).</p>
+<h3>2.5 Data processed only on this device</h3>
+<p>Voice, camera frames, barcode contents, speech recognition text and local command parsing results are processed on this device by default and are not uploaded. Only business data you confirm and sync reaches the cloud.</p>
+<h2>3. How we use information</h2>
+<ul>
+<li>Provide sign-in, device binding, organization creation, invites and member management;</li>
+<li>Sync products, stock and movements across devices and resolve sync conflicts;</li>
+<li>Verify Google Play subscriptions, enforce plan limits, and pause or resume sync;</li>
+<li>Keep the service secure, diagnose failures, and prevent abuse and fraud;</li>
+<li>Contact you through your email when necessary (email verification, password reset, important service notices).</li>
+</ul>
+<p>We do not sell your personal information or use your business data for advertising.</p>
+<h2>4. Where data is stored and how long we keep it</h2>
+<ul>
+<li><strong>Location</strong>: cloud collaboration servers and databases are hosted in the <strong>Oracle Cloud Infrastructure US East (Ashburn, Virginia) region</strong>. Cloudflare provides CDN, DNS and security, and may process requests at edge locations near you, but your business data is stored in the US region above.</li>
+<li><strong>Retention</strong>: account, organization and business data are kept while you use the service. When an owner deletes an organization, it enters a 30-day soft-delete period used only for recovery and security auditing, then is purged. When an account is deleted, the account, device bindings, refresh tokens and memberships are deleted immediately. Organization business data belongs to the organization and is managed by its owner.</li>
+<li><strong>Backups</strong>: server databases are backed up daily and backups are kept for 30 days for disaster recovery only, with access controls.</li>
+<li><strong>After deletion</strong>: information required by law (such as necessary security and billing records) may be retained for the minimum period required; otherwise it is no longer used to provide the service.</li>
+</ul>
+<h2>5. Sharing, processors and third-party components</h2>
+<p>We do not sell or share your personal information with unrelated third parties. We use the following service providers to process data:</p>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Purpose</th>
+<th>Data involved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google</strong></td>
+<td>Google Sign-In, Google Play subscriptions and payments, ML Kit barcode diagnostics</td>
+<td>Google account identifier, email, subscription status, purchase token, ML Kit diagnostics</td>
+</tr>
+<tr>
+<td><strong>Cloudflare</strong></td>
+<td>DNS, CDN, WAF, HTTPS and security</td>
+<td>Request logs (such as IP address and User-Agent)</td>
+</tr>
+<tr>
+<td><strong>Oracle Cloud Infrastructure</strong></td>
+<td>Cloud server and database hosting (US East, Ashburn)</td>
+<td>Account and business data</td>
+</tr>
+<tr>
+<td><strong>Feishu Mail (SMTP)</strong></td>
+<td>Send email verification and password reset emails</td>
+<td>Recipient email address and message content</td>
+</tr>
+<tr>
+<td><strong>Hugging Face / HF Mirror / ModelScope</strong></td>
+<td>Download public speech or command models</td>
+<td>Standard request logs; no business data</td>
+</tr>
+</tbody>
+</table>
+<p>Barcode scanning uses Google ML Kit (<code>com.google.mlkit:barcode-scanning</code>). According to Google's ML Kit data disclosure, the component sends Google device information (manufacturer, model, OS version and build, machine-learning hardware acceleration information), app package name and version, a per-install identifier that is not intended to uniquely identify a user or physical device, performance metrics, API configuration, input/output sizes, feature version, event types and error codes. This data is used for diagnostics and usage analysis and <strong>does not include barcode contents, products, stock, voice or camera frames</strong>. Google processes this data under its own privacy policy and states that it does not transfer it to third parties. See:</p>
 <ul>
 <li><a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></li>
 <li><a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a></li>
 </ul>
-<h3>On-device inference</h3>
 <p>sherpa-onnx and LiteRT-LM run on this device and do not send audio, text or business data over the network. The app contains no advertising SDKs and no separate analytics or crash-reporting SDKs.</p>
-<h2>7. What we do not collect</h2>
-<p>Our app code does not collect accounts, contacts, location, photos or other personal information, and does not sell or share your products, stock or movements with third parties. The ML Kit diagnostic data described in section 6 is processed by Google.</p>
-<h2>8. Storage, deletion and migration</h2>
+<h2>6. Permissions</h2>
 <ul>
-<li>Business data is stored in private app storage and is deleted when you uninstall the app or clear its data.</li>
-<li>You can export a <code>.vsbak</code> file from Settings → Data import &amp; export → Full backup. You control where the file is stored.</li>
-<li>Automatic cloud backup and device-to-device transfer are disabled. To move to a new device, export a full backup first and restore it there.</li>
-<li>The app has no account system, so there is no account deletion process; deleting local data does not require developer involvement.</li>
+<li><strong>Microphone</strong>: voice entry, on-device recognition; optional.</li>
+<li><strong>Camera</strong>: barcode scanning, on-device recognition; optional.</li>
+<li><strong>Notifications</strong> (Android 13 and later): model download progress; optional.</li>
+<li><strong>Network</strong>: speech or command model downloads, barcode component diagnostics, and data sync when cloud collaboration is enabled.</li>
+<li><strong>Foreground service</strong>: keeps model downloads running when the app is in the background.</li>
 </ul>
+<p>Denying optional permissions does not block app launch, typed entry, manual barcode entry or local inventory management. The app does not request contacts, location, photos, SMS, call logs or storage permissions. Current permission status is shown in Settings → About &amp; compliance → Permissions.</p>
+<h2>7. Your rights: access, export and deletion</h2>
+<ul>
+<li><strong>Access and correction</strong>: view and edit business data in the app; organization owners can manage members and roles.</li>
+<li><strong>Export</strong>: after signing in to cloud collaboration, use Cloud → Export my data to save the products, stock and movements of organizations your account can access as a JSON file to a location you choose.</li>
+<li><strong>Delete account</strong>: use Cloud → Delete account and confirm, or submit a request at <a href="https://voicestock.jayapp.cn/delete-account">https://voicestock.jayapp.cn/delete-account</a>. Deleting your account permanently removes the account, device bindings, sign-in sessions and memberships. If you are an organization owner, transfer or delete the organization first.</li>
+<li><strong>Leave organization</strong>: after leaving or being removed, an online device clears its local cloud data the next time it connects. Organization business data remains owned by the organization and managed by its owner.</li>
+<li><strong>Local data</strong>: uninstalling the app or clearing app data deletes local data. Automatic cloud backup and device-to-device transfer are disabled; export a full backup before changing devices.</li>
+<li><strong>Employee devices</strong>: after an employee is removed, the server immediately rejects their sync requests. Online devices clear local cloud data on their next connection, but we cannot remotely wipe offline devices or devices with modified systems or root access, and we cannot recall data an employee viewed or exported before removal. Remove departing staff promptly and manage devices and role permissions carefully.</li>
+</ul>
+<h2>8. Security</h2>
+<p>We use HTTPS/TLS in transit, salted password hashing, refresh token hashing and rotation, access controls, least privilege, signed tokens and server-side audit logs. No internet environment is absolutely secure. Protect your account and device lock screen, and grant employees only the roles they need. Hiding costs and margins from clerks is a UI-level control; employee devices may still contain historical data the employee was allowed to access.</p>
 <h2>9. Children</h2>
-<p>The app is not directed to children under 13 and does not knowingly collect their personal information.</p>
+<p>The app is intended for business operators and warehouse staff, is not directed to children under 13, and does not knowingly collect their personal information. If we learn of such collection, we will delete it promptly.</p>
 <h2>10. Changes</h2>
-<p>Policy updates are released with app versions and shown both in the app (Settings → About &amp; compliance → Privacy policy) and on the public page. Material changes will be noted in the app update description.</p>
+<p>Policy updates are released with app versions and shown both in the app (Settings → About &amp; compliance → Privacy policy) and on the public page. Material changes will be noted in the app update description. Continued use of cloud collaboration means you accept the updated policy.</p>
 <h2>11. Contact</h2>
-<p>For privacy questions, email <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#119;&#120;&#117;&#106;&#105;&#101;&#54;&#54;&#54;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#119;&#120;&#117;&#106;&#105;&#101;&#54;&#54;&#54;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a> or use the developer contact details provided on the Google Play store listing.</p>
+<p>For privacy questions, data access or deletion requests, email <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#119;&#120;&#117;&#106;&#105;&#101;&#54;&#54;&#54;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#119;&#120;&#117;&#106;&#105;&#101;&#54;&#54;&#54;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a> or use the developer contact details on the Google Play store listing. We will respond within a reasonable period.</p>
     </article>
   </div>
 </main>
